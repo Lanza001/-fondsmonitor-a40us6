@@ -2,7 +2,7 @@
   "isin": "LU2936783674",
   "wkn": "A40US6",
   "source": "Santander Factsheet (Monatswerte) + DAS INVESTMENT",
-  "updated_at": "2026-12-08T06:05:57Z",
+  "updated_at": "2026-12-08T20:22:03Z",
   "values": [
     {
       "date": "2025-02-28",
@@ -419,6 +419,10 @@
     {
       "date": "2026-12-03",
       "close": 101.36
+    },
+    {
+      "date": "2026-12-04",
+      "close": 101.43
     }
   ]
 }
